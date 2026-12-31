@@ -1,4 +1,4 @@
-import { validarPromotor, promoVigente } from "./promotor.js?v=146";
+import { validarPromotor, promoVigente } from "./promotor.js?v=147";
 
 const KEY = "dm_promo_vista";
 
