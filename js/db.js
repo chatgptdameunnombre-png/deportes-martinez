@@ -1,5 +1,5 @@
-import { firebaseConfig, usaFirebase } from "./config.js?v=146";
-import { PRODUCTOS_SEED } from "./seed.js?v=146";
+import { firebaseConfig, usaFirebase } from "./config.js?v=147";
+import { PRODUCTOS_SEED } from "./seed.js?v=147";
 
 const LS_KEY = "dm_productos";
 const LS_AUTH = "dm_auth";
