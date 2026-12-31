@@ -1,13 +1,13 @@
-import { catalogoRapido, fotosRapido, guardarCatalogo, productoRapido } from "./catalogo.js?v=146";
-import { setProductos, initCart, enCarrito, addCart } from "./cart.js?v=146";
-import { ENVIO_DOMICILIO, PERSONALIZACION_PRECIO, PROMO_WEBHOOK, NEGOCIO } from "./config.js?v=146";
-import { iniciarPago, iniciarTransferencia } from "./checkout.js?v=146";
-import { tieneTallas, tallasDe, stockDeTalla, stockTotal, precioTalla, precioDesde, preciosVarian, etiquetaStock, precioAntes } from "./tallas.js?v=146";
-import { onMayoreo, precioHTML, precioMay } from "./mayoreo.js?v=146";
-import { track, trackProducto, cerrarProducto } from "./track.js?v=146";
-import { promotorPorCodigo } from "./promotor.js?v=146";
-import { codigoDe, ponerCodigo, descuentoCodigo, revalidarCodigos } from "./codigos.js?v=146";
-import { fotoMedia } from "./fotos.js?v=146";
+import { catalogoRapido, fotosRapido, guardarCatalogo, productoRapido } from "./catalogo.js?v=147";
+import { setProductos, initCart, enCarrito, addCart } from "./cart.js?v=147";
+import { ENVIO_DOMICILIO, PERSONALIZACION_PRECIO, PROMO_WEBHOOK, NEGOCIO } from "./config.js?v=147";
+import { iniciarPago, iniciarTransferencia } from "./checkout.js?v=147";
+import { tieneTallas, tallasDe, stockDeTalla, stockTotal, precioTalla, precioDesde, preciosVarian, etiquetaStock, precioAntes } from "./tallas.js?v=147";
+import { onMayoreo, precioHTML, precioMay } from "./mayoreo.js?v=147";
+import { track, trackProducto, cerrarProducto } from "./track.js?v=147";
+import { promotorPorCodigo } from "./promotor.js?v=147";
+import { codigoDe, ponerCodigo, descuentoCodigo, revalidarCodigos } from "./codigos.js?v=147";
+import { fotoMedia } from "./fotos.js?v=147";
 const escH = t => String(t ?? "").replace(/[<>&"']/g, c => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;", "'": "&#39;" }[c]));
 
 const $ = s => document.querySelector(s);
@@ -500,7 +500,7 @@ function ponerDatosParaGoogle(p, precio, stock) {
 const escA = t => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 async function abrirAviso(p) {
-  const { conectarFormulario } = await import("./sugerencias.js?v=146");
+  const { conectarFormulario } = await import("./sugerencias.js?v=147");
   document.getElementById("avisoModal")?.remove();
   const m = document.createElement("div");
   m.className = "aviso-modal";
