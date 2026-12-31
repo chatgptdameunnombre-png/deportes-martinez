@@ -1,6 +1,6 @@
-import { firebaseConfig, usaFirebase } from "./config.js?v=146";
-import { permiteMedicion } from "./cookies.js?v=146";
-import { promotorActual } from "./promotor.js?v=146";
+import { firebaseConfig, usaFirebase } from "./config.js?v=147";
+import { permiteMedicion } from "./cookies.js?v=147";
+import { promotorActual } from "./promotor.js?v=147";
 
 const KEY = firebaseConfig.apiKey;
 const PROJ = firebaseConfig.projectId;
