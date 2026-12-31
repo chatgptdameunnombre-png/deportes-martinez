@@ -1,4 +1,4 @@
-import { firebaseConfig } from "./config.js?v=146";
+import { firebaseConfig } from "./config.js?v=147";
 
 const $ = s => document.querySelector(s);
 const PROJ = firebaseConfig.projectId;
