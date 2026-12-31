@@ -1,6 +1,7 @@
 export const ESCUDOS = {
   "AC Milan": "ac-milan",
   "Ajax": "ajax",
+  "Al-Nassr": "al-nassr",
   "Atlante": "atlante",
   "Atlas": "atlas",
   "Borussia Dortmund": "borussia-dortmund",
