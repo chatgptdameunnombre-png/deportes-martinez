@@ -1,11 +1,11 @@
-import { catalogoRapido, guardarCatalogo } from "./catalogo.js?v=146";
-import { setProductos, initCart, enCarrito } from "./cart.js?v=146";
-import { tieneTallas, stockTotal, precioDesde, preciosVarian, etiquetaStock, tallasDisponibles, precioAntes } from "./tallas.js?v=146";
-import { onMayoreo, precioHTML } from "./mayoreo.js?v=146";
-import { track } from "./track.js?v=146";
-import { tarjetaSugerenciaHTML, conectarFormulario } from "./sugerencias.js?v=146";
-import { ESCUDOS } from "./escudos.js?v=146";
-import { fotoMedia } from "./fotos.js?v=146";
+import { catalogoRapido, guardarCatalogo } from "./catalogo.js?v=147";
+import { setProductos, initCart, enCarrito } from "./cart.js?v=147";
+import { tieneTallas, stockTotal, precioDesde, preciosVarian, etiquetaStock, tallasDisponibles, precioAntes } from "./tallas.js?v=147";
+import { onMayoreo, precioHTML } from "./mayoreo.js?v=147";
+import { track } from "./track.js?v=147";
+import { tarjetaSugerenciaHTML, conectarFormulario } from "./sugerencias.js?v=147";
+import { ESCUDOS } from "./escudos.js?v=147";
+import { fotoMedia } from "./fotos.js?v=147";
 
 const $ = s => document.querySelector(s);
 const CAT = document.querySelector("#catalogo")?.dataset.categoria || null;
